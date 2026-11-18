@@ -11,6 +11,10 @@
 
 Zhenyong Wu, Grant F Kusick, Manon MM Berns, Sumana Raychaudhuri, Kie Itoh, Alexander M Walter, Edwin R Chapman, Shigeki Watanabe. "Synaptotagmin 7 docks synaptic vesicles to support facilitation and Doc2α-triggered asynchronous release". eLife 12:RP90632 (2024). DOI: [10.7554/eLife.90632](https://doi.org/10.7554/eLife.90632). Europe PMC: [PMC10972563](https://europepmc.org/article/PMC/PMC10972563).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Three supplementary spreadsheets, each one sheet (`Sheet1`), transcribed in `eLife-2024-PMC10972563-10.7554--elife.90632-syt7-doc2a-source-data.csv`:
@@ -199,7 +203,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (funding-statement). "The funders had no role in study design, data collection and interpretation, or the decision to submit the work for publication."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
